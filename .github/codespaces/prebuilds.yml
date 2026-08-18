@@ -1,0 +1,8 @@
+# Basic prebuild config for Codespaces
+name: Default prebuild
+on:
+  - push
+  - pull_request
+ref: refs/heads/main
+github:
+  public: true
